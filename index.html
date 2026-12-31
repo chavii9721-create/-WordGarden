@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Garden — TGAT & A-Level Vocabulary</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<div id="auth" class="auth">
+  <section class="auth-art"><div class="brand"><span class="logo">✿</span> wordgarden<span>.</span></div><div class="auth-illustration"><div class="orbit">✧</div><div class="book">Aa<span>✦</span><small> vocabulary</small></div><div class="orbit second">✿</div></div><h1>Grow your<br>word garden.</h1><p>เรียนคำศัพท์ทีละนิด เติบโตไปทุกวัน</p><div class="auth-note">510 กลุ่มคำศัพท์ • TGAT 1 / A-Level</div></section>
+  <section class="auth-panel"><div class="auth-inner"><div class="eyebrow">YOUR STUDY SPACE</div><h2 id="authTitle">กลับมาเรียนกันเถอะ!</h2><p class="muted" id="authSubtitle">เข้าสู่ระบบเพื่อเรียนต่อจากครั้งที่แล้ว</p><form id="authForm"><label for="username">ชื่อผู้ใช้</label><input id="username" autocomplete="username" minlength="2" maxlength="40" required placeholder="ชื่อผู้ใช้ของคุณ"><label for="password">รหัสผ่าน</label><input id="password" type="password" minlength="6" required placeholder="อย่างน้อย 6 ตัวอักษร" autocomplete="current-password"><button type="submit" class="primary wide" id="authSubmit">เข้าสู่ระบบ</button><p id="authError" role="alert"></p></form><p class="muted"> <span id="authSwitchText">ยังไม่มีบัญชี?</span> <button id="authSwitch" class="text-button">สมัครสมาชิก</button></p><p class="fine">ข้อมูลบันทึกบนเบราว์เซอร์และอุปกรณ์นี้เท่านั้น</p></div></section>
+</div>
+<div id="app" hidden>
+<aside class="sidebar">
+  <div class="brand"><span class="logo">✿</span> wordgarden<span>.</span></div>
+  <div class="small-label">LEARN</div>
+  <nav id="nav">
+    <button data-page="home" class="active"><span>⌂</span> หน้าหลัก</button>
+    <button data-page="cards"><span>▣</span> Flashcards</button>
+    <button data-page="match"><span>⤨</span> ลากจับคู่</button>
+    <button data-page="type"><span>⌨</span> พิมพ์เติมคำ</button>
+    <button data-page="review"><span>↻</span> ทบทวน</button>
+    <button data-page="dictionary"><span>☰</span> คลังคำศัพท์</button>
+    <button data-page="stats"><span>▥</span> สถิติ</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="mini-progress"><span class="small-label">YOUR GARDEN</span><strong id="sideCount">0 / 510</strong><div class="progress"><i id="sideBar"></i></div><small>คำศัพท์ที่จำได้</small></div><button id="logout" class="ghost wide">ออกจากระบบ</button></div>
+</aside>
+<div class="workspace"><header class="topbar"><div><span class="breadcrumb">TGAT / A-LEVEL ENGLISH</span><div id="pageTitle">หน้าหลัก</div></div><div class="top-actions"><button id="theme" class="icon-btn" title="สลับธีม" aria-label="สลับธีม">☾</button><div class="profile"><div class="avatar" id="avatar">W</div><div><b id="profileName"></b><small>นักเรียน</small></div></div></div></header>
+<main id="content"></main>
+<footer>Word Garden ✿ • คำศัพท์จากเอกสาร พี่เกม GATENGCOOLCOOL เพื่อการเรียนส่วนตัว</footer></div>
+</div>
+<div id="toast" role="status"></div>
+</body>
+</html>
